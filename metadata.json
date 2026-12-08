@@ -1,0 +1,6 @@
+{
+  "name": "Automated Sorting Conveyor",
+  "description": "ROS 2 style browser simulation with X-ray inspection portal, robotic pick-and-place arm, live production telemetry, and interactive node architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
